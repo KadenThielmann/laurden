@@ -203,5 +203,6 @@ export const WORD_BANK = [
     { word: "MOVES", message: `You pulled off a tie from a lost position! In chess, fighting back for a draw when in a losing position is one of the most important skills!<br><br>It was impressive seeing you calculating what moves you needed to make and pulling it off!<br><br>Hopefully you get a chill week soon 🤞🏻❤️` },
     { word: "SORTED", message: `We finally got all your teaching supplies sorted and put away!<br><br>I love moving your things into the house 😍<br><br>Praying today goes well with interview prep and that you don't feel too overwhelmed or anxious 🙏🏻` },
     { word: "READY", message: `You are so ready for this interview! You've put in the work to prepare and you have amazing experience and references.<br><br>You are an amazing teacher and you genuinely care for the well-being and development of your students and that comes across naturally with how you speak ❤️<br><br>Praying God calms your nerves and opens the right doors for you 🙏🏻` },
+    { word: "NAILED", message: `YOU NAILED IT! 🎉❤️<br><br>I'm so proud of how hard you worked on your application and preparing for your interview! God was so good yesterday and you gave it all you could!<br><br>Now we hand over this waiting period to Him and trust whatever door He opens! 🙏🏻` },
     { word: "H", message: "Refresh page" }
 ];
