@@ -206,5 +206,6 @@ export const WORD_BANK = [
     { word: "NAILED", message: `YOU NAILED IT! 🎉❤️<br><br>I'm so proud of how hard you worked on your application and preparing for your interview! God was so good yesterday and you gave it all you could!<br><br>Now we hand over this waiting period to Him and trust whatever door He opens! 🙏🏻` },
     { word: "ADVENT", message: `You make me feel so special and loved and chosen every day 🥹<br><br>Thank you for the effort that you put into doing meaningful things for me and intentionally loving me in ways you know I need ❤️🥰<br><br>Your advent for me is sooo cutie I love it so much!<br><br>I love you baby and I appreciate you so much ❤️` },
     { word: "PARADE", message: `Our Christmas festivities continue! I've been looking forward to today since you told me about it. It sounds so fun 🥰<br><br>I hope the weather holds off so we can do the full list of activities!` },
+    { word: "GINGER", message: `It was so much fun making gingerbread houses with you and your sisters yesterday! Everything felt so natural ❤️<br><br>You lowkey crushed it with your house and scenery! You're so creative 😍` },
     { word: "H", message: "Refresh page" }
 ];
