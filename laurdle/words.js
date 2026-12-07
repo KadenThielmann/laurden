@@ -207,5 +207,6 @@ export const WORD_BANK = [
     { word: "ADVENT", message: `You make me feel so special and loved and chosen every day 🥹<br><br>Thank you for the effort that you put into doing meaningful things for me and intentionally loving me in ways you know I need ❤️🥰<br><br>Your advent for me is sooo cutie I love it so much!<br><br>I love you baby and I appreciate you so much ❤️` },
     { word: "PARADE", message: `Our Christmas festivities continue! I've been looking forward to today since you told me about it. It sounds so fun 🥰<br><br>I hope the weather holds off so we can do the full list of activities!` },
     { word: "GINGER", message: `It was so much fun making gingerbread houses with you and your sisters yesterday! Everything felt so natural ❤️<br><br>You lowkey crushed it with your house and scenery! You're so creative 😍` },
+    { word: "HEALTH", message: `Praying for your health and continued recovery of your body and ankle 🙏🏻❤️<br><br>I love getting to take care of you when you're sick—or on any kind of day.<br><br>Under 250 days until we commit to be there for each other in sickness and in health ❤️` },
     { word: "H", message: "Refresh page" }
 ];
