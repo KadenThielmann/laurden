@@ -209,5 +209,6 @@ export const WORD_BANK = [
     { word: "GINGER", message: `It was so much fun making gingerbread houses with you and your sisters yesterday! Everything felt so natural ❤️<br><br>You lowkey crushed it with your house and scenery! You're so creative 😍` },
     { word: "HEALTH", message: `Praying for your health and continued recovery of your body and ankle 🙏🏻❤️<br><br>I love getting to take care of you when you're sick—or on any kind of day.<br><br>Under 250 days until we commit to be there for each other in sickness and in health ❤️` },
     { word: "RETURN", message: `It's going to be so fun for you and the kids for you to return to Willow today!<br><br>I hope you feel energized and have a great time with all the kids you already know and the JKs 😊<br><br>I love that they get to experience your joy and care again today 🥰` },
+    { word: "HONEY", message: `We booked our honeymoon!! 🍯🌙😍❤️<br><br>It's so exciting to have the major pieces booked and now we can work on planning the details!<br><br>Baby we're going to Sweden AND Iceland!! 🗺️` },
     { word: "H", message: "Refresh page" }
 ];
