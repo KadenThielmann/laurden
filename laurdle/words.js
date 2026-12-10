@@ -210,5 +210,6 @@ export const WORD_BANK = [
     { word: "HEALTH", message: `Praying for your health and continued recovery of your body and ankle 🙏🏻❤️<br><br>I love getting to take care of you when you're sick—or on any kind of day.<br><br>Under 250 days until we commit to be there for each other in sickness and in health ❤️` },
     { word: "RETURN", message: `It's going to be so fun for you and the kids for you to return to Willow today!<br><br>I hope you feel energized and have a great time with all the kids you already know and the JKs 😊<br><br>I love that they get to experience your joy and care again today 🥰` },
     { word: "HONEY", message: `We booked our honeymoon!! 🍯🌙😍❤️<br><br>It's so exciting to have the major pieces booked and now we can work on planning the details!<br><br>Baby we're going to Sweden AND Iceland!! 🗺️` },
+    { word: "SLEEP", message: `I hope you slept well and I'm praying your sleep goes back to normal soon ❤️<br><br>You have a much needed break coming up soon for your body to recover 🙏🏻<br><br>Also, deciding where we're going to sleep in the nights following our wedding is so exciting!!` },
     { word: "H", message: "Refresh page" }
 ];
