@@ -211,5 +211,6 @@ export const WORD_BANK = [
     { word: "RETURN", message: `It's going to be so fun for you and the kids for you to return to Willow today!<br><br>I hope you feel energized and have a great time with all the kids you already know and the JKs 😊<br><br>I love that they get to experience your joy and care again today 🥰` },
     { word: "HONEY", message: `We booked our honeymoon!! 🍯🌙😍❤️<br><br>It's so exciting to have the major pieces booked and now we can work on planning the details!<br><br>Baby we're going to Sweden AND Iceland!! 🗺️` },
     { word: "SLEEP", message: `I hope you slept well and I'm praying your sleep goes back to normal soon ❤️<br><br>You have a much needed break coming up soon for your body to recover 🙏🏻<br><br>Also, deciding where we're going to sleep in the nights following our wedding is so exciting!!` },
+    { word: "ADAPT", message: `I'm so impressed with how well you can adapt in the moment with little to no support!<br><br>Even when you were left with almost nothing to go off of and when it felt scary needing to piece everything together yourself, you made it work and you created the best environment possible for the students given your resources.<br><br>You're such a strong, capable teacher and I'm so proud of you! 🥰` },
     { word: "H", message: "Refresh page" }
 ];
