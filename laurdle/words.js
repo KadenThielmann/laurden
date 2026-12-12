@@ -212,5 +212,6 @@ export const WORD_BANK = [
     { word: "HONEY", message: `We booked our honeymoon!! 🍯🌙😍❤️<br><br>It's so exciting to have the major pieces booked and now we can work on planning the details!<br><br>Baby we're going to Sweden AND Iceland!! 🗺️` },
     { word: "SLEEP", message: `I hope you slept well and I'm praying your sleep goes back to normal soon ❤️<br><br>You have a much needed break coming up soon for your body to recover 🙏🏻<br><br>Also, deciding where we're going to sleep in the nights following our wedding is so exciting!!` },
     { word: "ADAPT", message: `I'm so impressed with how well you can adapt in the moment with little to no support!<br><br>Even when you were left with almost nothing to go off of and when it felt scary needing to piece everything together yourself, you made it work and you created the best environment possible for the students given your resources.<br><br>You're such a strong, capable teacher and I'm so proud of you! 🥰` },
+    { word: "MIDDLE", message: `Happy 8 months, my love! ❤️🥹<br><br>Today is extra special because we're exactly in the middle—halfway between the day I saw you walking toward me at The Boathouse and the day I get to watch you walk toward me down the aisle 😭💒<br><br>I can't wait for the next 8 months and forever with you ❤️` },
     { word: "H", message: "Refresh page" }
 ];
