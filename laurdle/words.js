@@ -214,5 +214,6 @@ export const WORD_BANK = [
     { word: "ADAPT", message: `I'm so impressed with how well you can adapt in the moment with little to no support!<br><br>Even when you were left with almost nothing to go off of and when it felt scary needing to piece everything together yourself, you made it work and you created the best environment possible for the students given your resources.<br><br>You're such a strong, capable teacher and I'm so proud of you! 🥰` },
     { word: "MIDDLE", message: `Happy 8 months, my love! ❤️🥹<br><br>Today is extra special because we're exactly in the middle—halfway between the day I saw you walking toward me at The Boathouse and the day I get to watch you walk toward me down the aisle 😭💒<br><br>I can't wait for the next 8 months and forever with you ❤️` },
     { word: "GATHER", message: `I loved getting to gather with your relatives for the day yesterday and celebrating Christmas together!<br><br>I'm sorry I hurt you in bowling 😭<br><br>It was such a good day! Even driving with you was fun ❤️` },
+    { word: "MILES", message: `This was the weekend of driving, especially for you!<br><br>But all the miles in the car feel short with you in the passenger seat ❤️<br><br>I'm looking forward to all our future drives together!` },
     { word: "H", message: "Refresh page" }
 ];
