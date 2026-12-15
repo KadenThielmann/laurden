@@ -215,5 +215,6 @@ export const WORD_BANK = [
     { word: "MIDDLE", message: `Happy 8 months, my love! ❤️🥹<br><br>Today is extra special because we're exactly in the middle—halfway between the day I saw you walking toward me at The Boathouse and the day I get to watch you walk toward me down the aisle 😭💒<br><br>I can't wait for the next 8 months and forever with you ❤️` },
     { word: "GATHER", message: `I loved getting to gather with your relatives for the day yesterday and celebrating Christmas together!<br><br>I'm sorry I hurt you in bowling 😭<br><br>It was such a good day! Even driving with you was fun ❤️` },
     { word: "MILES", message: `This was the weekend of driving, especially for you!<br><br>But all the miles in the car feel short with you in the passenger seat ❤️<br><br>I'm looking forward to all our future drives together!` },
+    { word: "SPROUT", message: `Your Brussels sprouts (also, I thought it was brussel sprouts until now) and cauliflower were highlights yesterday! 🤤😍<br><br>I love getting to spend time with the people who have helped your faith and understanding of God grow 🙏🏻<br><br>Your trust in God is so evident in how you live. It's such an admirable quality and demonstrates your deep faith ❤️` },
     { word: "H", message: "Refresh page" }
 ];
