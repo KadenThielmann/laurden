@@ -216,5 +216,6 @@ export const WORD_BANK = [
     { word: "GATHER", message: `I loved getting to gather with your relatives for the day yesterday and celebrating Christmas together!<br><br>I'm sorry I hurt you in bowling 😭<br><br>It was such a good day! Even driving with you was fun ❤️` },
     { word: "MILES", message: `This was the weekend of driving, especially for you!<br><br>But all the miles in the car feel short with you in the passenger seat ❤️<br><br>I'm looking forward to all our future drives together!` },
     { word: "SPROUT", message: `Your Brussels sprouts (also, I thought it was brussel sprouts until now) and cauliflower were highlights yesterday! 🤤😍<br><br>I love getting to spend time with the people who have helped your faith and understanding of God grow 🙏🏻<br><br>Your trust in God is so evident in how you live. It's such an admirable quality and demonstrates your deep faith ❤️` },
+    { word: "TENDER", message: `You have such a soft, gentle, compassionate heart. How you love and care for others demonstrates your deep love for Jesus.<br><br>Yesterday was an incredibly hard day for you and you handled it with such grace making sure everyone was kept in the loop and had their voices heard.<br><br>I'm so blessed to be loved and cared for by you every single day ❤️` },
     { word: "H", message: "Refresh page" }
 ];
