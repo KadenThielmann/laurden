@@ -220,5 +220,6 @@ export const WORD_BANK = [
     { word: "FINALE", message: `It was so fun watching the Survivor finale together and making an event out of it ❤️<br><br>You continue to impress! Calling the winner as early as you did was a power play!<br><br>I'm looking forward to all the future seasons together 🥰` },
     { word: "CANADA", message: `The Endos are back in Canada! It was so much fun seeing them yesterday. Judah loves you soo much 🥹❤️<br><br>Somehow I forgot how chaotic it is in a house with them 😅<br><br>I'm so happy we're entering auntie and uncle mode!!` },
     { word: "HOCKEY", message: `It was fun going to the ice dogs game with Meg and Dev and Ollie!<br><br>I'm looking forward to more games with you and being able to walk to the arena 🥰<br><br>I've loved getting more into hockey!` },
+    { word: "CIRQUE", message: `It was so much fun having a full day date yesterday ❤️<br><br>Even though I was sick and loopy for half of the day, it was a wonderful day with you!<br><br>I loved the show and experiencing that together 🥰` },
     { word: "H", message: "Refresh page" }
 ];
