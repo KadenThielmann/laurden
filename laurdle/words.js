@@ -222,5 +222,6 @@ export const WORD_BANK = [
     { word: "HOCKEY", message: `It was fun going to the ice dogs game with Meg and Dev and Ollie!<br><br>I'm looking forward to more games with you and being able to walk to the arena 🥰<br><br>I've loved getting more into hockey!` },
     { word: "CIRQUE", message: `It was so much fun having a full day date yesterday ❤️<br><br>Even though I was sick and loopy for half of the day, it was a wonderful day with you!<br><br>I loved the show and experiencing that together 🥰` },
     { word: "BREAK", message: `Christmas break starts this evening! I'm excited to start it off by going to the movies with your family 🥰 It'll be a much needed time of relaxation after the Christmas party but I'm glad for the opportunity to share God's love with the group leading up to Christmas.<br><br>We get to spend a lot of time together and with family and friends! ❤️` },
+    { word: "FIGHT", message: `Let's see if this is a tricky one!<br><br>It seems like a fitting word choice after yesterday's movie 😅<br><br>And it's fitting for Judah and Zekie half the time 🤼<br><br>I'm looking forward to another day with you ❤️` },
     { word: "H", message: "Refresh page" }
 ];
