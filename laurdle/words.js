@@ -225,5 +225,6 @@ export const WORD_BANK = [
     { word: "FIGHT", message: `Let's see if this is a tricky one!<br><br>It seems like a fitting word choice after yesterday's movie 😅<br><br>And it's fitting for Judah and Zekie half the time 🤼<br><br>I'm looking forward to another day with you ❤️` },
     { word: "SWISS", message: `Probably the trickiest word yet!<br><br>I love that we have so many fun things to look forward to over the Christmas break and beyond with family and friends!<br><br>Yesterday reminded me of our virtual dinner dates 🥰` },
     { word: "STORES", message: `We made it through a full day of stores and shopping - although it was mostly parking lot conversations 🥰<br><br>I love that we are able to have honest conversations about how to better love and care for each other ❤️<br><br>I've been LOVING the Christmas season with you and can’t wait for what’s in store next!!` },
+    { word: "CHRIST", message: `Merry Christmas my love! 🙏❤️<br><br>So thankful for the gift of Jesus and that we both want to know and follow Him. I’m so thankful for you and the Christ-like love you show me – genuine care and selflessness.<br><br>Thank you for all of the thoughtful gifts you gave me 🥹❤️` },
     { word: "H", message: "Refresh page" }
 ];
