@@ -228,5 +228,6 @@ export const WORD_BANK = [
     { word: "CHRIST", message: `Merry Christmas my love! 🙏❤️<br><br>So thankful for the gift of Jesus and that we both want to know and follow Him. I’m so thankful for you and the Christ-like love you show me – genuine care and selflessness.<br><br>Thank you for all of the thoughtful gifts you gave me 🥹❤️` },
     { word: "GAMES", message: `Yesterday was soo much fun!! I absolutely loved playing all those games with your family 😍<br><br>And getting some “He’s a Cook now” and “Welcome to the family” comments was very nice 🥰<br><br>The best part was being together throughout the full day ❤️ It was such a good day! Thank you God for such rich blessings in our lives 🙏` },
     { word: "ATTUNE", message: `You are so attuned to my needs and emotions and care for me so well ❤️<br><br>You are incredibly self-reflective, which is so attractive and admirable!<br><br>I love how we’re constantly working on communicating well and openly 🥰` },
+    { word: "DECODE", message: `After our first two rounds of getting used to the game, we locked in and performed well in Decrypto!<br><br>I LOVE having you as my automatic teammate and I have that to look forward to for the rest of my life?! I’m so lucky!<br><br>Your competitiveness and strategic mind are soo attractive 😍` },
     { word: "H", message: "Refresh page" }
 ];
