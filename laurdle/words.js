@@ -227,5 +227,6 @@ export const WORD_BANK = [
     { word: "STORES", message: `We made it through a full day of stores and shopping - although it was mostly parking lot conversations 🥰<br><br>I love that we are able to have honest conversations about how to better love and care for each other ❤️<br><br>I've been LOVING the Christmas season with you and can’t wait for what’s in store next!!` },
     { word: "CHRIST", message: `Merry Christmas my love! 🙏❤️<br><br>So thankful for the gift of Jesus and that we both want to know and follow Him. I’m so thankful for you and the Christ-like love you show me – genuine care and selflessness.<br><br>Thank you for all of the thoughtful gifts you gave me 🥹❤️` },
     { word: "GAMES", message: `Yesterday was soo much fun!! I absolutely loved playing all those games with your family 😍<br><br>And getting some “He’s a Cook now” and “Welcome to the family” comments was very nice 🥰<br><br>The best part was being together throughout the full day ❤️ It was such a good day! Thank you God for such rich blessings in our lives 🙏` },
+    { word: "ATTUNE", message: `You are so attuned to my needs and emotions and care for me so well ❤️<br><br>You are incredibly self-reflective, which is so attractive and admirable!<br><br>I love how we’re constantly working on communicating well and openly 🥰` },
     { word: "H", message: "Refresh page" }
 ];
