@@ -230,6 +230,6 @@ export const WORD_BANK = [
     { word: "ATTUNE", message: `You are so attuned to my needs and emotions and care for me so well ❤️<br><br>You are incredibly self-reflective, which is so attractive and admirable!<br><br>I love how we’re constantly working on communicating well and openly 🥰` },
     { word: "DECODE", message: `After our first two rounds of getting used to the game, we locked in and performed well in Decrypto!<br><br>I LOVE having you as my automatic teammate and I have that to look forward to for the rest of my life?! I’m so lucky!<br><br>Your competitiveness and strategic mind are soo attractive 😍` },
     { word: "LEGACY", message: `It was special hearing about Rita's legacy of being a devoted follower of Jesus, wife, mother, and a selfless supporter.<br><br>She clearly lived an impactful life and touched countless lives through her life and death.<br><br>Praying for all the family and friends who are grieving and that Rita's desire for people to know Jesus would continue to stir in those that knew her 🙏🏻` },
-    { word: "JIGSAW", message: `It was fun doing the puzzle with your grandma and aunt and getting the opportunity to take care of your needs ❤️<br><br>I love doing puzzles with you and seeing how quick you are!` },
+    { word: "JIGSAW", message: `It was fun doing the puzzle with your grandma and aunt and getting the opportunity to take care of your needs ❤️<br><br>I love doing puzzles with you and seeing how quick you are! 🧠` },
     { word: "H", message: "Refresh page" }
 ];
