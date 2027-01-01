@@ -232,5 +232,6 @@ export const WORD_BANK = [
     { word: "LEGACY", message: `It was special hearing about Rita's legacy of being a devoted follower of Jesus, wife, mother, and a selfless supporter.<br><br>She clearly lived an impactful life and touched countless lives through her life and death.<br><br>Praying for all the family and friends who are grieving and that Rita's desire for people to know Jesus would continue to stir in those that knew her 🙏🏻` },
     { word: "JIGSAW", message: `It was fun doing the puzzle with your grandma and aunt and getting the opportunity to take care of your needs ❤️<br><br>I love doing puzzles with you and seeing how quick you are! 🧠` },
     { word: "REREAD", message: `You completed your goal! Very impressive!!<br><br>You ended on such a good book. It had me crying multiple times 😭❤️<br><br>I’m looking forward to tracking my reading moving forward!` },
+    { word: "YEARS", message: `Happy New Years baby!! 🥳 ❤️<br><br>2026 was so good and I'm so thankful for all the ways God blessed us individually and our relationship this year 🙏🏻<br><br>I'm so excited to experience all God has for us this year and to do it all by your side ❤️` },
     { word: "H", message: "Refresh page" }
 ];
