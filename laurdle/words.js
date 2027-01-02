@@ -233,5 +233,6 @@ export const WORD_BANK = [
     { word: "JIGSAW", message: `It was fun doing the puzzle with your grandma and aunt and getting the opportunity to take care of your needs ❤️<br><br>I love doing puzzles with you and seeing how quick you are! 🧠` },
     { word: "REREAD", message: `You completed your goal! Very impressive!!<br><br>You ended on such a good book. It had me crying multiple times 😭❤️<br><br>I’m looking forward to tracking my reading moving forward!` },
     { word: "YEARS", message: `Happy New Years baby!! 🥳 ❤️<br><br>2026 was so good and I'm so thankful for all the ways God blessed us individually and our relationship this year 🙏🏻<br><br>I'm so excited to experience all God has for us this year and to do it all by your side ❤️` },
+    { word: "MOVIES", message: `It was such a fun day of movies and working on our wedding planning!<br><br>I've been looking forward to joining in on all your Christmas break traditions including this 🥰<br><br>PS I'm writing this while looking at you and thinking about how incredibly beautiful you are and how blessed I am 😍` },
     { word: "H", message: "Refresh page" }
 ];
